@@ -28,6 +28,6 @@ Todo:
   * Cistrome prediction from the mouse cell lines to examine enhancers related to genes
   * Ellen to transfer bam's from OICR cluster
   * Mutual exclusivity test of long-tail TCGA breast cancer genes
-  * Ellen ran GeneFu on her own samples
+  * Ellen ran GeneFu and METABRIC on her own samples
   * Check clustering for the RNAseq profiles, talk with Arvind to discuss clustering between mouse and human transcriptomes
 
