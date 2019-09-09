@@ -1,5 +1,5 @@
 # Home
-[Home](https://github.com/pughlab/schramek_epibreast/wiki)
+[[Home|wiki]]
 
 # Meetings
 [[Meeting 1|August-15th-Meeting]]
