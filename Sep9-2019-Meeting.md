@@ -38,7 +38,7 @@ In attendance:
   * If we see differences in peak distribution, do we see distribution difference in enhancers or LINE elements?
   * Calling of super-enhancers
   * RNA-seq: Map from open-chromatin to differentially regulated genes
-    * Nominate enhancers and link them to certain genes.  Find genes and link them to the genes (Using C3D)
+    * Nominate enhancers and link them to certain genes using C3D
   * Using RNA-seq they see clear clusters for PC clustering.  If we do the same with ATAC-seq, can we reproduce those clusters?
   * Comparison with ENCODE SCREEN data, we need to standardize pipeline: 
     * candidate cRE's with the enhancers that are lost or gained from the mouse models
